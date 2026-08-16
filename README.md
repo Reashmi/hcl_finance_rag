@@ -81,6 +81,8 @@ The complete application flow is:
 
 
 Project Structure
+
+
 finance-rag/
 │
 ├── app.py
