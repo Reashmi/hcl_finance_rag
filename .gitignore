@@ -1,0 +1,22 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Vector store (can be large / regeneratable — remove this line if you
+# want to commit a small chroma_db for grading convenience)
+chroma_db/
+
+# OS / editor
+.DS_Store
+.vscode/
+*.swp
+
+# Streamlit
+.streamlit/secrets.toml
